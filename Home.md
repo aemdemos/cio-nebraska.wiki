@@ -1,5 +1,8 @@
 # Welcome to the cio-nebraska wiki!
 
+we'll use the AEMDemos Sharepoint for the Summit demo.
+But I think we should tell the customer to start on setting that up in the meantime, as IT depts can be slow.
+
 ### Page URLs to migrate for Summit
 
 
