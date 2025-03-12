@@ -7,7 +7,7 @@ But I think we should tell the customer to start on setting that up in the meant
 
 404 page: https://final--cio-nebraska--aemdemos.aem.page/404
 
-</head>
+
 
 <body link=blue vlink=purple>
 
@@ -34,6 +34,52 @@ https://cio.nebraska.gov/about/about-ocio.html | https://final--cio-nebraska--ae
 
 </body>
 
-</html>
-
-
+These are the routes I have set up, the top level one is the one I’m not 100% sure about, I had to do a catch-all on that so the css and js would work:
+"Routes": {
+      "defaultRoute": {
+        "ClusterId": "newSiteCluster",
+        "Match": {
+          "Path": "/{**catch-all}"
+        }
+      },
+      "aboutRoute": {
+        "ClusterId": "newSiteCluster",
+        "Match": {
+          "Path": "/about/{**catch-all}"
+        }
+      },
+      "draftsRoute": {
+        "ClusterId": "newSiteCluster",
+        "Match": {
+          "Path": "/drafts/{**catch-all}"
+        }
+      },
+      "fragmentsRoute": {
+        "ClusterId": "newSiteCluster",
+        "Match": {
+          "Path": "/fragments/{**catch-all}"
+        }
+      },
+      "iconsRoute": {
+        "ClusterId": "newSiteCluster",
+        "Match": {
+          "Path": "/icons/{**catch-all}"
+        }
+      },
+      "newsRoute": {
+        "ClusterId": "newSiteCluster",
+        "Match": {
+          "Path": "/news/{**catch-all}"
+        }
+      },
+      "ratesRoute": {
+        "ClusterId": "newSiteCluster",
+        "Match": {
+          "Path": "/rates/{**catch-all}"
+        }
+      },
+      "recognitionRoute": {
+        "ClusterId": "newSiteCluster",
+        "Match": {
+          "Path": "/recognition/{**catch-all}"
+        }
