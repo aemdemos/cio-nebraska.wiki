@@ -12,8 +12,8 @@ But I think we should tell the customer to start on setting that up in the meant
 
 Original site (on preview URL) | New site | Validation Notes
 -- | -- | --
-https://catcio.nebraska.gov/ | https://main--cio-nebraska--aemdemos.aem.page/ | Missing bg images 
-https://catcio.nebraska.gov/contact/index.html | https://main--cio-nebraska--aemdemos.aem.page/contact | 404s on the catcio link, EDS link loads correctly
+https://catcio.nebraska.gov/ | https://main--cio-nebraska--aemdemos.aem.page/ | Fixed in #254 - Missing bg images
+https://catcio.nebraska.gov/contact/index.html | https://main--cio-nebraska--aemdemos.aem.page/contact | Fixed redirect - 404s on the catcio link, EDS link loads correctly
 https://catcio.nebraska.gov/news/index.html | https://main--cio-nebraska--aemdemos.aem.page/news | Identical, no console errors
 https://catcio.nebraska.gov/news/serv-announcements/index.html | https://main--cio-nebraska--aemdemos.aem.page/news/serv-announcements | Identical, no console errors
 https://catcio.nebraska.gov/rates/ | https://main--cio-nebraska--aemdemos.aem.page/rates | Identical, no console errors
