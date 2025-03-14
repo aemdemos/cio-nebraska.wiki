@@ -10,22 +10,19 @@ But I think we should tell the customer to start on setting that up in the meant
 <body link=blue vlink=purple>
 
 
-Original site (on preview URL) | New site
--- | --
-https://catcio.nebraska.gov/ | https://main--cio-nebraska--aemdemos.aem.page/
-https://catcio.nebraska.gov/contact/index.html | https://main--cio-nebraska--aemdemos.aem.page/contact
-https://catcio.nebraska.gov/news/index.html | https://main--cio-nebraska--aemdemos.aem.page/news
-https://catcio.nebraska.gov/news/serv-announcements/index.html | https://main--cio-nebraska--aemdemos.aem.page/news/serv-announcements
-https://catcio.nebraska.gov/rates/ | https://main--cio-nebraska--aemdemos.aem.page/rates
-https://catcio.nebraska.gov/recognition/index.html | https://main--cio-nebraska--aemdemos.aem.page/recognition
-https://catcio.nebraska.gov/servicedesk/feedback/feedback.php | https://main--cio-nebraska--aemdemos.aem.page/servicedesk/feedback/feedback-php
-https://catcio.nebraska.gov/servicedesk/index.html | https://main--cio-nebraska--aemdemos.aem.page/servicedesk
-https://catcio.nebraska.gov/servicedesk/metrics/metrics.html | https://main--cio-nebraska--aemdemos.aem.page/servicedesk/metrics/metrics
-https://catcio.nebraska.gov/news/reports/index.html | https://main--cio-nebraska--aemdemos.aem.page/news/reports
-https://catcio.nebraska.gov/about/about-ocio.html | https://main--cio-nebraska--aemdemos.aem.page/about/about-ocio
-  |  
-
-
+Original site (on preview URL) | New site | Validation Notes
+-- | -- | --
+https://catcio.nebraska.gov/ | https://main--cio-nebraska--aemdemos.aem.page/ | Missing bg images 
+https://catcio.nebraska.gov/contact/index.html | https://main--cio-nebraska--aemdemos.aem.page/contact | 404s on the catcio link, EDS link loads correctly
+https://catcio.nebraska.gov/news/index.html | https://main--cio-nebraska--aemdemos.aem.page/news | Identical, no console errors
+https://catcio.nebraska.gov/news/serv-announcements/index.html | https://main--cio-nebraska--aemdemos.aem.page/news/serv-announcements | Identical, no console errors
+https://catcio.nebraska.gov/rates/ | https://main--cio-nebraska--aemdemos.aem.page/rates | Identical, no console errors
+https://catcio.nebraska.gov/recognition/index.html | https://main--cio-nebraska--aemdemos.aem.page/recognition | Identical, no console errors
+https://catcio.nebraska.gov/servicedesk/feedback/feedback.php | https://main--cio-nebraska--aemdemos.aem.page/servicedesk/feedback/feedback-php | Catcio URL instantly redirects to https://cio.nebraska.gov/servicedesk/feedback/feedback.php, EDS page 404s
+https://catcio.nebraska.gov/servicedesk/index.html | https://main--cio-nebraska--aemdemos.aem.page/servicedesk | Identical, no console errors
+https://catcio.nebraska.gov/servicedesk/metrics/metrics.html | https://main--cio-nebraska--aemdemos.aem.page/servicedesk/metrics/metrics | on catcio, 2 of 3 images (Incident Request Metrics, Service Request Metrics) failed to load on first request, but loaded on refresh. Could not replicate in Incognito/alternate browser.
+https://catcio.nebraska.gov/news/reports/index.html | https://main--cio-nebraska--aemdemos.aem.page/news/reports | Identical, no console errors
+https://catcio.nebraska.gov/about/about-ocio.html | https://main--cio-nebraska--aemdemos.aem.page/about/about-ocio  | Identical, no console errors, embedded video loads and plays, same behavior. 
 
 ***
 
@@ -49,7 +46,6 @@ https://cio.nebraska.gov/servicedesk/index.html | https://final--cio-nebraska--a
 https://cio.nebraska.gov/servicedesk/metrics/metrics.html | https://final--cio-nebraska--aemdemos.aem.page/servicedesk/metrics/metrics
 https://cio.nebraska.gov/news/reports/index.html | https://final--cio-nebraska--aemdemos.aem.page/news/reports
 https://cio.nebraska.gov/about/about-ocio.html | https://final--cio-nebraska--aemdemos.aem.page/about/about-ocio
-  |  
 
 
 </body>
